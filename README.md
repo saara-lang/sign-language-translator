@@ -1,91 +1,130 @@
-# Sign Language Translator
+Sign Language Translator 🤟
 
-A Python-based sign language translation project. The backend folder currently contains the application entry point (`app.py`), model-related code, trained-model storage, and dataset files.
+A real-time Sign Language Translator built using Python, Flask, OpenCV, and Machine Learning. The application detects hand gestures through a camera and predicts corresponding American Sign Language (ASL) letters.
 
-> **Project status:** Update this README as the implementation is finalized. The exact model architecture, supported signs, framework, and frontend/API details have not yet been confirmed.
+✨ Features
+Real-time hand detection.
+ASL letter recognition using a trained machine learning model.
+Live camera feed.
+Prediction display with confidence-based filtering.
+Web-based interface using HTML, CSS, and JavaScript.
+Dedicated Home, Translator, and About pages.
+🛠️ Technologies Used
 
-## Project structure
+Backend
 
-```text
+Python
+Flask
+OpenCV
+NumPy
+Joblib
+
+Frontend
+
+HTML
+CSS
+JavaScript
+
+Machine Learning
+
+Trained ASL classification model
+Hand landmark detection
+📁 Project Structure
+text
 signtranslator/
-└── backend/
-    ├── app.py
-    ├── camera_test.py
-    ├── camera_test.jpg
-    ├── dataset/
-    ├── model/
-    ├── trained_models/
-    ├── venv/                 # Local virtual environment (not committed)
-    └── requirments.txt       # Consider renaming to requirements.txt
-```
+│
+├── backend/
+│   ├── dataset/
+│   ├── model/
+│   │   └── gesture_detection.py
+│   ├── trained_models/
+│   │   └── asl_static_model.pkl
+│   ├── app.py
+│   ├── camera_test.py
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── static/
+│   │   ├── css/
+│   │   └── js/
+│   │
+│   └── templates/
+│       ├── index.html
+│       ├── translator.html
+│       └── about.html
+│
+├── .gitignore
+└── README.md
 
-## Requirements
+⚙️ Installation and Setup
+1. Clone the repository
+bash
+git clone https://github.com/YOUR_USERNAME/sign-language-translator.git
 
-- Python 3
-- A webcam, if using live camera-based recognition
-- The Python packages listed in the dependency file
+2. Navigate to the backend folder
+bash
+cd sign-language-translator/backend
 
-## Setup
+3. Create a virtual environment
+bash
+python -m venv venv
 
-Open a terminal in the `backend` directory.
+4. Activate the virtual environment
 
-1. Create and activate a virtual environment:
+Windows PowerShell:
 
-   **Windows PowerShell**
-   ```powershell
-   py -m venv venv
-   .\venv\Scripts\Activate.ps1
-   ```
+powershell
+.\venv\Scripts\Activate.ps1
 
-2. Install dependencies.
+5. Install dependencies
+bash
+pip install -r requirments.txt
 
-   The file shown in the current project folder is named `requirments.txt` (misspelled). Either rename it to `requirements.txt` and run:
+6. Run the application
+bash
+python app.py
 
-   ```powershell
-   pip install -r requirements.txt
-   ```
 
-   or keep its current name and run:
+Open your browser and visit:
 
-   ```powershell
-   pip install -r requirments.txt
-   ```
+text
+http://127.0.0.1:5000/
 
-3. Start the backend:
+🌐 Application Routes
+Route	Description
+/	Home page
+/translator	Sign language translator
+/about	About the project
+/video_feed	Camera video stream
+/prediction	Latest ASL prediction
+🤖 Trained Model
 
-   ```powershell
-   python app.py
-   ```
+The application loads its trained ASL classification model from:
 
-   Follow the address and instructions printed in the terminal. If `app.py` is not configured as a server entry point, use the run command documented in that file instead.
+text
+backend/trained_models/asl_static_model.pkl
 
-## Camera test
 
-To run the camera test, if the script is configured for your webcam:
+The model processes hand landmark coordinates to predict ASL letters.
 
-```powershell
-python camera_test.py
-```
+📷 Camera Requirements
 
-Allow camera access if Windows asks for permission.
+The current implementation uses OpenCV to access the camera connected to the computer running the Python application.
 
-## Models and dataset
+A working webcam and appropriate camera permissions are required.
 
-- Place the required training or inference data in the expected `dataset/` location.
-- Keep required model files in the expected `model/` or `trained_models/` location.
-- Large datasets and model weights may be better stored using Git LFS or a release/download link rather than ordinary Git commits.
-- The `.gitignore` in this starter setup excludes `dataset/`. If your project needs the dataset in GitHub, remove that ignore rule deliberately and check file size and privacy first.
-- If a trained model is essential for running the app, make sure you provide it through Git LFS, a release, or documented download instructions.
+🚀 Future Improvements
+Support for additional ASL gestures.
+Word and sentence formation.
+Improved prediction accuracy.
+Browser-based webcam access.
+Online deployment for public access.
+👩‍💻 Project
 
-## Before pushing to GitHub
+Sign Language Translator
 
-- [ ] Confirm the project name and add a short description of what it recognizes/translates.
-- [ ] Rename `requirments.txt` to `requirements.txt` (recommended).
-- [ ] Check that no passwords, API keys, personal data, or private dataset files are included.
-- [ ] Decide how the dataset and trained model files will be shared.
-- [ ] Add screenshots or a short demo GIF once the application works.
-- [ ] Add the actual frontend/API usage instructions, supported signs, and model details.
+Developed as a machine learning and computer vision project focused on making communication more accessible.
 
-## License
+📄 License
 
-No license has been selected yet. Add a `LICENSE` file before presenting the repository as open source.
+A license has not yet been selected for this project.E` file before presenting the repository as open source.
