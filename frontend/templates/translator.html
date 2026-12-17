@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translator - AI Sign Language</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <a href="/" class="back-btn">← Home</a>
+                <h1>🤟 Sign Language Translator</h1>
+            </div>
+        </header>
+        
+        
+<main class="translator-main">
+    <div class="camera-section">
+        <div class="video-container">
+            <img id="cameraFeed"
+                 src=""
+                 width="800"
+                 alt="Live camera feed">
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="control-btn primary">
+                Start Camera
+            </button>
+            <button id="stopBtn" class="control-btn secondary">
+                Stop Camera
+            </button>
+        </div>
+    </div>
+
+    <div class="output-section">
+        <div class="recognized-text">
+            <h3>Recognized Gesture:</h3>
+            <div class="text-display" id="textDisplay">
+                Show your hand gesture!
+            </div>
+        </div>
+    </div>
+</main>
+
+                
+                <div class="gesture-guide">
+                    <h4>Supported Gestures:</h4>
+                    <div class="gesture-list">
+                        <span>Hello ✋</span>
+                        <span>Yes 👍</span>
+                        <span>No 👈</span>
+                        <span>Thank You 🙏</span>
+                        <span>Stop 🛑</span>
+                        <span>I Love You 🤟</span>
+                        <span>Help 🙋</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

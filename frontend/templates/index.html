@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Sign Language Translator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="title">🤟 AI Sign Language Translator</h1>
+            <p class="subtitle">Real-time hand gesture recognition to text and speech</p>
+        </header>
+        
+        <main>
+            <div class="hero">
+                <div class="hero-content">
+                    <h2>Break Communication Barriers</h2>
+                    <p>Transform sign language gestures into spoken words instantly using cutting-edge computer vision.</p>
+                    <a href="/translator" class="cta-button">🚀 Start Translator</a>
+                </div>
+                <div class="hero-image">
+                    <div class="demo-gif">✋➡️"Hello"</div>
+                </div>
+            </div>
+            
+            <div class="features">
+                <h3>Key Features</h3>
+                <div class="feature-grid">
+                    <div class="feature">
+                        <span>🎥</span>
+                        <h4>Live Camera</h4>
+                        <p>Real-time webcam feed</p>
+                    </div>
+                    <div class="feature">
+                        <span>✋</span>
+                        <h4>Gesture Detection</h4>
+                        <p>Recognizes 7+ sign language gestures</p>
+                    </div>
+                    <div class="feature">
+                        <span>💬</span>
+                        <h4>Text & Speech</h4>
+                        <p>Instant text display and voice output</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-section">
+                <a href="/translator" class="cta-button large">Get Started Now</a>
+            </div>
+        </main>
+        
+        <nav class="bottom-nav">
+            <a href="/translator" class="nav-btn primary">Translator</a>
+            <a href="/about" class="nav-btn">About</a>
+        </nav>
+    </div>
+</body>
+</html>

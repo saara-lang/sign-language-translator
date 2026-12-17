@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - AI Sign Language Translator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="back-btn">← Home</a>
+            <h1>About AI Sign Language Translator</h1>
+        </header>
+        
+        <main class="about-main">
+            <section class="about-section">
+                <h2>🎯 Project Mission</h2>
+                <p>Our AI Sign Language Translator bridges the communication gap between sign language users and the hearing world. Using state-of-the-art computer vision, we convert hand gestures into text and speech in real-time.</p>
+            </section>
+            
+            <section class="tech-stack">
+                <h2>🛠️ Technologies Used</h2>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <span>🐍</span>
+                        <h4>Python + Flask</h4>
+                        <p>Backend server</p>
+                    </div>
+                    <div class="tech-item">
+                        <span>🎥</span>
+                        <h4>OpenCV + MediaPipe</h4>
+                        <p>Hand landmark detection</p>
+                    </div>
+                    <div class="tech-item">
+                        <span>🌐</span>
+                        <h4>HTML/CSS/JS</h4>
+                        <p>Modern responsive UI</p>
+                    </div>
+                    <div class="tech-item">
+                        <span>🔊</span>
+                        <h4>Web Speech API</h4>
+                        <p>Text-to-speech</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="impact">
+                <h2>💡 Why It Matters</h2>
+                <ul>
+                    <li>Enables real-time communication for 70M+ deaf individuals worldwide</li>
+                    <li>Promotes inclusivity in education, workplaces, and social settings</li>
+                    <li>Reduces dependency on human interpreters</li>
+                    <li>Supports multiple sign language gestures</li>
+                </ul>
+            </section>
+        </main>
+        
+        <footer>
+            <a href="/translator" class="cta-button">Try Translator Now</a>
+        </footer>
+    </div>
+</body>
+</html>
